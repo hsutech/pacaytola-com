@@ -1,0 +1,19 @@
+{
+  "sourcePr": "https://github.com/hsutech/pbns/pull/32",
+  "approvedBodyPreserved": true,
+  "client": "clubtickets",
+  "domain": "pacaytola.com",
+  "url": "https://pacaytola.com/blog/ir-concierto-sin-conocer-grupo-gijon/",
+  "checks": {
+    "assignmentRegistry": true,
+    "liveAssignmentSheet": true,
+    "build": true,
+    "metadata": true,
+    "toc": true,
+    "bodyWords": 1369
+  },
+  "sources": [
+    "https://www.gijon.es/es/directorio/teatro-jovellanos"
+  ],
+  "verifiedOn": "2026-11-27"
+}
